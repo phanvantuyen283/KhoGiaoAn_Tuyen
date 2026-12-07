@@ -1,6 +1,2559 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07T11:01:57Z",
-  "total_files": 0,
-  "subjects": {}
+  "updated_at": "2026-12-07T14:02:32Z",
+  "total_files": 287,
+  "subjects": {
+    "am_nhac": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "Am_Nhac_4_Tuan_01-04.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_01-04.docx",
+            "sha": "691564e2ab19c748066b43601784591c2d4283fa56882f3424ecc25c617783e9",
+            "size": 1324800
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "Am_Nhac_4_Tuan_01-04.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_01-04.docx",
+            "sha": "691564e2ab19c748066b43601784591c2d4283fa56882f3424ecc25c617783e9",
+            "size": 1324800
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "Am_Nhac_4_Tuan_01-04.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_01-04.docx",
+            "sha": "691564e2ab19c748066b43601784591c2d4283fa56882f3424ecc25c617783e9",
+            "size": 1324800
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "Am_Nhac_4_Tuan_01-04.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_01-04.docx",
+            "sha": "691564e2ab19c748066b43601784591c2d4283fa56882f3424ecc25c617783e9",
+            "size": 1324800
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "Am_Nhac_4_Tuan_05-08.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_05-08.docx",
+            "sha": "33a44acf853c86f7991b9b99df469541eb64efda1a6a90df7ec80b51aa115064",
+            "size": 2543774
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "Am_Nhac_4_Tuan_05-08.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_05-08.docx",
+            "sha": "33a44acf853c86f7991b9b99df469541eb64efda1a6a90df7ec80b51aa115064",
+            "size": 2543774
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "Am_Nhac_4_Tuan_05-08.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_05-08.docx",
+            "sha": "33a44acf853c86f7991b9b99df469541eb64efda1a6a90df7ec80b51aa115064",
+            "size": 2543774
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "Am_Nhac_4_Tuan_05-08.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_05-08.docx",
+            "sha": "33a44acf853c86f7991b9b99df469541eb64efda1a6a90df7ec80b51aa115064",
+            "size": 2543774
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "Am_Nhac_4_Tuan_09-12.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_09-12.docx",
+            "sha": "a20e838890c33b87e395e4965f9b4276ad6e1893a275eadde9ec9fe9b07353c0",
+            "size": 506472
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "Am_Nhac_4_Tuan_09-12.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_09-12.docx",
+            "sha": "a20e838890c33b87e395e4965f9b4276ad6e1893a275eadde9ec9fe9b07353c0",
+            "size": 506472
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "Am_Nhac_4_Tuan_09-12.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_09-12.docx",
+            "sha": "a20e838890c33b87e395e4965f9b4276ad6e1893a275eadde9ec9fe9b07353c0",
+            "size": 506472
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "Am_Nhac_4_Tuan_09-12.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_09-12.docx",
+            "sha": "a20e838890c33b87e395e4965f9b4276ad6e1893a275eadde9ec9fe9b07353c0",
+            "size": 506472
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "Am_Nhac_4_Tuan_13-18.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_13-18.docx",
+            "sha": "ba575183ab6159d8b61bd820d3a471d6826741c927f03835c961fffb65041162",
+            "size": 2095379
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "Am_Nhac_4_Tuan_13-18.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_13-18.docx",
+            "sha": "ba575183ab6159d8b61bd820d3a471d6826741c927f03835c961fffb65041162",
+            "size": 2095379
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "Am_Nhac_4_Tuan_13-18.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_13-18.docx",
+            "sha": "ba575183ab6159d8b61bd820d3a471d6826741c927f03835c961fffb65041162",
+            "size": 2095379
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "Am_Nhac_4_Tuan_13-18.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_13-18.docx",
+            "sha": "ba575183ab6159d8b61bd820d3a471d6826741c927f03835c961fffb65041162",
+            "size": 2095379
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "Am_Nhac_4_Tuan_13-18.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_13-18.docx",
+            "sha": "ba575183ab6159d8b61bd820d3a471d6826741c927f03835c961fffb65041162",
+            "size": 2095379
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "Am_Nhac_4_Tuan_13-18.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_13-18.docx",
+            "sha": "ba575183ab6159d8b61bd820d3a471d6826741c927f03835c961fffb65041162",
+            "size": 2095379
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "Am_Nhac_4_Tuan_19-22.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_19-22.docx",
+            "sha": "55c781c12c1fcf6fe6860d896d0d93a22368ec7005934e3a6e97cc4c74781ab8",
+            "size": 661630
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "Am_Nhac_4_Tuan_19-22.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_19-22.docx",
+            "sha": "55c781c12c1fcf6fe6860d896d0d93a22368ec7005934e3a6e97cc4c74781ab8",
+            "size": 661630
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "Am_Nhac_4_Tuan_19-22.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_19-22.docx",
+            "sha": "55c781c12c1fcf6fe6860d896d0d93a22368ec7005934e3a6e97cc4c74781ab8",
+            "size": 661630
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "Am_Nhac_4_Tuan_19-22.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_19-22.docx",
+            "sha": "55c781c12c1fcf6fe6860d896d0d93a22368ec7005934e3a6e97cc4c74781ab8",
+            "size": 661630
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "Am_Nhac_4_Tuan_23-26.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_23-26.docx",
+            "sha": "aaac2c8081583cba51d1df6ff9aa67a3828d6909f667834430456345107baa17",
+            "size": 223679
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "Am_Nhac_4_Tuan_23-26.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_23-26.docx",
+            "sha": "aaac2c8081583cba51d1df6ff9aa67a3828d6909f667834430456345107baa17",
+            "size": 223679
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "Am_Nhac_4_Tuan_23-26.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_23-26.docx",
+            "sha": "aaac2c8081583cba51d1df6ff9aa67a3828d6909f667834430456345107baa17",
+            "size": 223679
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "Am_Nhac_4_Tuan_23-26.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_23-26.docx",
+            "sha": "aaac2c8081583cba51d1df6ff9aa67a3828d6909f667834430456345107baa17",
+            "size": 223679
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "Am_Nhac_4_Tuan_27-30.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_27-30.docx",
+            "sha": "170e100064660fb95c1abee44e3c8929ce001bc2e439d92d6114aed4c4680c08",
+            "size": 326311
+          }
+        ],
+        "tuan_28": [
+          {
+            "name": "Am_Nhac_4_Tuan_27-30.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_27-30.docx",
+            "sha": "170e100064660fb95c1abee44e3c8929ce001bc2e439d92d6114aed4c4680c08",
+            "size": 326311
+          }
+        ],
+        "tuan_29": [
+          {
+            "name": "Am_Nhac_4_Tuan_27-30.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_27-30.docx",
+            "sha": "170e100064660fb95c1abee44e3c8929ce001bc2e439d92d6114aed4c4680c08",
+            "size": 326311
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "Am_Nhac_4_Tuan_27-30.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_27-30.docx",
+            "sha": "170e100064660fb95c1abee44e3c8929ce001bc2e439d92d6114aed4c4680c08",
+            "size": 326311
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "Am_Nhac_4_Tuan_31-35.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_31-35.docx",
+            "sha": "691717f3a570ee368196d46c19d63f37bbb57da09bda21e6f306842f90c17c5e",
+            "size": 460809
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "Am_Nhac_4_Tuan_31-35.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_31-35.docx",
+            "sha": "691717f3a570ee368196d46c19d63f37bbb57da09bda21e6f306842f90c17c5e",
+            "size": 460809
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "Am_Nhac_4_Tuan_31-35.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_31-35.docx",
+            "sha": "691717f3a570ee368196d46c19d63f37bbb57da09bda21e6f306842f90c17c5e",
+            "size": 460809
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "Am_Nhac_4_Tuan_31-35.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_31-35.docx",
+            "sha": "691717f3a570ee368196d46c19d63f37bbb57da09bda21e6f306842f90c17c5e",
+            "size": 460809
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "Am_Nhac_4_Tuan_31-35.docx",
+            "path": "am_nhac/khoi_4/Am_Nhac_4_Tuan_31-35.docx",
+            "sha": "691717f3a570ee368196d46c19d63f37bbb57da09bda21e6f306842f90c17c5e",
+            "size": 460809
+          }
+        ]
+      }
+    },
+    "cong_nghe": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "Cong_Nghe_4_Tuan_01.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_01.docx",
+            "sha": "4571bd8f29a85ead7896be464b432d2d63a1a533110767cb17c08ff992cf34e6",
+            "size": 121914
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "Cong_Nghe_4_Tuan_02.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_02.docx",
+            "sha": "b4934493085628739c3ecd8ea6d843c1f0ad3b68ae1781e5efc861291a0665bc",
+            "size": 144999
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "Cong_Nghe_4_Tuan_03.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_03.docx",
+            "sha": "57a0edb2e1a7312388a9ce779df682dffb42c6a00aa6219e7fe6d7dd05d78a93",
+            "size": 142835
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "Cong_Nghe_4_Tuan_04.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_04.docx",
+            "sha": "4e4f8f19eed415fbc9bfbf3895cdb5976734587f9f94f984ec43265c9acc995b",
+            "size": 158380
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "Cong_Nghe_4_Tuan_05.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_05.docx",
+            "sha": "0ab74ab886c36f217941acac32c4bcce61e702c2ba1290ff1cbb169b5dddaac5",
+            "size": 106374
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "Cong_Nghe_4_Tuan_06.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_06.docx",
+            "sha": "5e9e457ea695e69fbe019550df62dcf4e378c678d0410a3ae2c89f50ce03daf5",
+            "size": 152353
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "Cong_Nghe_4_Tuan_07.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_07.docx",
+            "sha": "c09986b6415e7db812bf064f5f644bddb7ddfaa764f82701f5091010f61dc89f",
+            "size": 304607
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "Cong_Nghe_4_Tuan_08.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_08.docx",
+            "sha": "056659bf77d0550c36038f3819207d792c812155cd77dad3f4ed07e3898dcd9f",
+            "size": 92204
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "Cong_Nghe_4_Tuan_09.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_09.docx",
+            "sha": "8fb99d602e1bcf9f5a41d06de9d5dd6972701f2abebe3ccaa2978d6934088e66",
+            "size": 242025
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "Cong_Nghe_4_Tuan_10.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_10.docx",
+            "sha": "7898979edb369ce700ce24c104b2a6045d3e69902985e97f04914f01f4d0ebd8",
+            "size": 274723
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "Cong_Nghe_4_Tuan_11.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_11.docx",
+            "sha": "19f56be2db48111a4d3e4506b528c8540f103502862658778ab55e19f4870855",
+            "size": 145268
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "Cong_Nghe_4_Tuan_12.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_12.docx",
+            "sha": "8b37a203474c51734cc1891fd80900d7a16380da58589c3c851c3bc055151c56",
+            "size": 129759
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "Cong_Nghe_4_Tuan_13.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_13.docx",
+            "sha": "7a6b90881e5f3008f6c7bbf0d576500c14e8b1bd6ec737efaf330806bd015bb1",
+            "size": 333200
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "Cong_Nghe_4_Tuan_14.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_14.docx",
+            "sha": "84f75919b98d32e96a252fedd6833a86d129108c9d506c6439d55a81fd556ddc",
+            "size": 103733
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "Cong_Nghe_4_Tuan_15.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_15.docx",
+            "sha": "c5344c2879ca1fd5c99f91416864f349f4ef0851fc09c1eb4f14c4aedf7ccb8b",
+            "size": 59225
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "Cong_Nghe_4_Tuan_16.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_16.docx",
+            "sha": "80ab9b76f8b88b0a5918f50c7ede8a1788152ccfcd71ee259a30a455ca958b07",
+            "size": 243994
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "Cong_Nghe_4_Tuan_17.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_17.docx",
+            "sha": "2db2be24c870662991a0d8e7b63f5a42ca703b11b0a180777a48c8f18f5ab9c9",
+            "size": 146606
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "Cong_Nghe_4_Tuan_18.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_18.docx",
+            "sha": "9dc0059671fa083d3fae140710050fb8a86d93f7ea7613de8997bb57766727d2",
+            "size": 284128
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "Cong_Nghe_4_Tuan_19.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_19.docx",
+            "sha": "260e9a32724aeab51ed669e3db76d7f31ad41b9051141b0de618093b86a08a50",
+            "size": 30930
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "Cong_Nghe_4_Tuan_20.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_20.docx",
+            "sha": "714087a2a0b0149fa1796cbfe3406773b58129f9275ae4ec14b1f625546d5080",
+            "size": 30229
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "Cong_Nghe_4_Tuan_21.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_21.docx",
+            "sha": "31ca586a81d19f464690ff027547c88a155b859805c9ae54767f962995e1ff6b",
+            "size": 319033
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "Cong_Nghe_4_Tuan_22.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_22.docx",
+            "sha": "cd50e2541ac3ebb578f2104d34807763e6c93393c199e2d0ff88e3d7ee10c051",
+            "size": 105200
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "Cong_Nghe_4_Tuan_23.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_23.docx",
+            "sha": "382ee9b5301d2cf137b128cb3b0a3edfe79896e3312e234f97db65ae0f63f31c",
+            "size": 109829
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "Cong_Nghe_4_Tuan_24.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_24.docx",
+            "sha": "8d59db026521a3693887d4d79239b085b51ee3d20d32bf3509dcccb57723248d",
+            "size": 182757
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "Cong_Nghe_4_Tuan_25.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_25.docx",
+            "sha": "7178494b0728afdc6d7910816d8db31e688c39b4823cb09402de9e2c7b0d55ab",
+            "size": 139200
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "Cong_Nghe_4_Tuan_26.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_26.docx",
+            "sha": "7ee130b37abdaaf746693fd4511a1cfce092e7a6208c60b6d707eec7d85ff4c5",
+            "size": 295111
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "Cong_Nghe_4_Tuan_27.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_27.docx",
+            "sha": "7073288807a80691867bb20f79ead37fd7d80654eaf2e42c76b8f4626ed61e0e",
+            "size": 231300
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "Cong_Nghe_4_Tuan_30.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_30.docx",
+            "sha": "3071f4eda716c7723112d359b4b60cda83d59d3f6e65443e4ab202f545aadb80",
+            "size": 248846
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "Cong_Nghe_4_Tuan_31.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_31.docx",
+            "sha": "ddbdefdbd2cbb3a6d660ac9f1d7b5f0d610b8a81c2c66523a9c1a1053d16fd5f",
+            "size": 262147
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "Cong_Nghe_4_Tuan_32.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_32.docx",
+            "sha": "2972d61ed55fafa01eead27ecc0add6ed0c8ed44142d4a8febbe1ad2a7f7b9d6",
+            "size": 203406
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "Cong_Nghe_4_Tuan_33.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_33.docx",
+            "sha": "9fb7feb6146895f1938f28c1f5c7b45ac1a0bce311c6258d7e50a972f4736c01",
+            "size": 235383
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "Cong_Nghe_4_Tuan_34.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_34.docx",
+            "sha": "8b490e9d5aed1657b3a6c429092b058c5d83c488f89ba549e54318c5ae53e790",
+            "size": 29822
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "Cong_Nghe_4_Tuan_35.docx",
+            "path": "cong_nghe/khoi_4/Cong_Nghe_4_Tuan_35.docx",
+            "sha": "4466a4b92a9941253765b5cc1d4a164af06d816ebb33ef0a01449fbcb5144d64",
+            "size": 31605
+          }
+        ]
+      }
+    },
+    "dao_duc": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "Dao_Duc_4_Tuan_01.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_01.docx",
+            "sha": "e6affd20da1a5b8f1f36e1de9aac77364e2a2fe69e75732b6945d11891cc0fc7",
+            "size": 428847
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "Dao_Duc_4_Tuan_02.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_02.docx",
+            "sha": "1994ea10d86ffd97ab9760e3e48e6b0d73c77466fef59ce129714ad2efb8cdad",
+            "size": 494559
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "Dao_Duc_4_Tuan_03.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_03.docx",
+            "sha": "06f9ba9acb35785dcc0615cf7e53dc108618538dc1a62d3e29b52ffa2d7b178b",
+            "size": 314354
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "Dao_Duc_4_Tuan_04.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_04.docx",
+            "sha": "5501145ad361b6f190c31056329680082036f265c8775ce2f0e1c67fab64254c",
+            "size": 550694
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "Dao_Duc_4_Tuan_05.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_05.docx",
+            "sha": "af7a06301a87ba29b1ec320ea410a55fc259716c723c63b38609c3f649c8fc4d",
+            "size": 633524
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "Dao_Duc_4_Tuan_06.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_06.docx",
+            "sha": "0f1b5c7f55416fa7fe273a38c20a25cacf32eafb382b5d9602e98d260b321bda",
+            "size": 247192
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "Dao_Duc_4_Tuan_07.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_07.docx",
+            "sha": "e8374ed92df7de09790ddd5a096dcd3a36f347f038ae4c8f5f466f780dfc1799",
+            "size": 309192
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "Dao_Duc_4_Tuan_08.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_08.docx",
+            "sha": "22036f6d15bb0c8894766dd377a8e1c4ec28c0799e3d3ed119bcf6c188fa5722",
+            "size": 472107
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "Dao_Duc_4_Tuan_09.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_09.docx",
+            "sha": "ae0dcfd2e8958022ec9600c4e7f473ddbc93d035145384d5ef12f63b728d891b",
+            "size": 31770
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "Dao_Duc_4_Tuan_10.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_10.docx",
+            "sha": "d45fa1e80a1df8b2eddf2fa8a5fcd50e84a3a01344df9def138d87dcab63a17e",
+            "size": 260340
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "Dao_Duc_4_Tuan_11.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_11.docx",
+            "sha": "3ae1dbbcb72605b52517a5e67c99fa25c58e60fb78677bcc9f23d6f8506e9020",
+            "size": 201458
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "Dao_Duc_4_Tuan_12.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_12.docx",
+            "sha": "c667bc585ef0d3b1a6add612798510441f69659d7db3b36951edcfcb5782d0bb",
+            "size": 321891
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "Dao_Duc_4_Tuan_13.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_13.docx",
+            "sha": "255f7639477bdd609620ff5e1725b44f5221154782efe20246d46dbf2b52b296",
+            "size": 775295
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "Dao_Duc_4_Tuan_14.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_14.docx",
+            "sha": "dfb5bab4e1fb797b1a8cb3d7ee8450fc203a070fa06b8a0ece379f1181699965",
+            "size": 352117
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "Dao_Duc_4_Tuan_15.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_15.docx",
+            "sha": "7ceec94ac7a1eec9e957af0b446eb455f69e63743a6d991b94b19e8f81d21fe3",
+            "size": 149062
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "Dao_Duc_4_Tuan_16.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_16.docx",
+            "sha": "5b929b12a9b6289516c871a824e4a3b57dbf7d4396818efae47e09c1453d4681",
+            "size": 925611
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "Dao_Duc_4_Tuan_17.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_17.docx",
+            "sha": "a5355474e5a9302c5dc9fe885f3b8a05483615daf241e0ec5a0eca318ac5ba8c",
+            "size": 33346
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "Dao_Duc_4_Tuan_18.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_18.docx",
+            "sha": "71eff82041df933958b60d13b272cbc4262b189251408d6bb50e7d6995f7bae1",
+            "size": 30682
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "Dao_Duc_4_Tuan_19.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_19.docx",
+            "sha": "b9996ae4ff2ddd083747b8dd121adef47779bff81a12e48aa2db01d699a43704",
+            "size": 29944
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "Dao_Duc_4_Tuan_20.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_20.docx",
+            "sha": "6882f647ceeb1f0b0e7b33bde513e742ec28efd1ad2590f4adfecf7269d89d27",
+            "size": 489198
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "Dao_Duc_4_Tuan_21.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_21.docx",
+            "sha": "8fcb9acb1b1630e7aeaafe870f4b6d2c0dd4426d7d3a474023586a8fb8b37c2b",
+            "size": 832746
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "Dao_Duc_4_Tuan_22.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_22.docx",
+            "sha": "cbf99967773bb76ec37aa7d8aedff710bdd715947e6cea90a1f8451d8c0e1fee",
+            "size": 570076
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "Dao_Duc_4_Tuan_23.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_23.docx",
+            "sha": "6ae8846b60637b858c386030b41594178281ea581f19c3ebb618998a4badba6a",
+            "size": 397089
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "Dao_Duc_4_Tuan_24.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_24.docx",
+            "sha": "b4325190bae025a0e8c96a98796bf55bf627c8374e178a0f21130fd613df5434",
+            "size": 398335
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "Dao_Duc_4_Tuan_25.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_25.docx",
+            "sha": "905ba42ef2405e7acd1555219ae747f806ee8d88c5b631b159324210caa23be9",
+            "size": 275756
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "Dao_Duc_4_Tuan_26.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_26.docx",
+            "sha": "d0d35288742d0235af17f91b90ca046592b33d10ce27568330a7aca1c259cc9e",
+            "size": 31418
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "Dao_Duc_4_Tuan_27.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_27.docx",
+            "sha": "5c0372e6afd93c47cd3674eef1797edcac1dc3270079f816cd6f78b6420efa5b",
+            "size": 553082
+          }
+        ],
+        "tuan_28": [
+          {
+            "name": "Dao_Duc_4_Tuan_28.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_28.docx",
+            "sha": "879241947647e10221911c73866edfd8503bc079822b119a7f0459ae629b4e6e",
+            "size": 191956
+          }
+        ],
+        "tuan_29": [
+          {
+            "name": "Dao_Duc_4_Tuan_29.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_29.docx",
+            "sha": "b5376930c063955c97c96d28a032bddbffe50aa2f73c9c1387a53a9a5c3c7f21",
+            "size": 483462
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "Dao_Duc_4_Tuan_30.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_30.docx",
+            "sha": "db5a4a1b04e82d74bef8c6b3d5149122758fb7d8b613cbd74e69e54252ab9b41",
+            "size": 624969
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "Dao_Duc_4_Tuan_31.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_31.docx",
+            "sha": "07b758cc28997d573983476458ae2226f7f24da0aac80832854f9f8be05818d5",
+            "size": 573484
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "Dao_Duc_4_Tuan_32.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_32.docx",
+            "sha": "86b29f59f71fce4351a59fe0855529bf06e869bd0569e7c32d227395cf200541",
+            "size": 369720
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "Dao_Duc_4_Tuan_33.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_33.docx",
+            "sha": "73ea17f3cfe2692a17e7d3080529384822e846402589eb558e886c4f1c03cafb",
+            "size": 317086
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "Dao_Duc_4_Tuan_34.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_34.docx",
+            "sha": "262bbf393534099c3ae54b6d7ca565e97df7f865500ee7525633c2f657b0c8dc",
+            "size": 585518
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "Dao_Duc_4_Tuan_35.docx",
+            "path": "dao_duc/khoi_4/Dao_Duc_4_Tuan_35.docx",
+            "sha": "c112de7e5eea107bf62e1a4ee5e1f9f12d740b40c2106578df05ff2b7a6898f8",
+            "size": 29587
+          }
+        ]
+      }
+    },
+    "hdtn": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "HDTN_4_Tuan_01.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_01.docx",
+            "sha": "ff41041f66ba4a76c36d78396d6d9e4b2288463a9d17c1cb031235eb56dc3bce",
+            "size": 804341
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "HDTN_4_Tuan_02.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_02.docx",
+            "sha": "30d11f8b37962197f2bf965ad0b5d2bd6b0d20c0e0a0ec69220d87657a5e1977",
+            "size": 1686700
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "HDTN_4_Tuan_03.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_03.docx",
+            "sha": "ea52cb4f3c3f3105c3c5353128ea8082baa213894021aafa48b89bda05193a44",
+            "size": 2058860
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "HDTN_4_Tuan_04.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_04.docx",
+            "sha": "d30de18886e4659e112ecf0bb266d8f92cfed8611938c9b5929291728e9edadf",
+            "size": 40064
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "HDTN_4_Tuan_05.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_05.docx",
+            "sha": "d1f58d00ef3b6f20c70852ddbc0f070b84ef9630386d7b6300681e94727fdcfe",
+            "size": 1785536
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "HDTN_4_Tuan_06.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_06.docx",
+            "sha": "cfd7b31b6dd2f35f2a8b19accbac1b4a726be2cb70f38f924a83a6ea4cc9d502",
+            "size": 1995120
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "HDTN_4_Tuan_07.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_07.docx",
+            "sha": "6615924462d473f24408183066ae11fb6da1ca3b39a33e9242369cf44f391305",
+            "size": 1848055
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "HDTN_4_Tuan_08.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_08.docx",
+            "sha": "9dbeed98e44f6098224c35c89cd19a4b159a5fc0fdb892c3510f514a48eb29f8",
+            "size": 2787495
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "HDTN_4_Tuan_09.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_09.docx",
+            "sha": "98fbf3f2b38ce3bd5fcfee76ea533e509ca4be3621a5407f3b11db93d6076fa7",
+            "size": 2170869
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "HDTN_4_Tuan_10.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_10.docx",
+            "sha": "205bc394ab96fc739cc8a0ba11dcfc2eca895d4ba7a37b0f700cf98d5d206557",
+            "size": 3143437
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "HDTN_4_Tuan_11.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_11.docx",
+            "sha": "379c99ce6a3b8cbc041d081dc021b895c276289f6948192d1f32f916b0407df6",
+            "size": 2376814
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "HDTN_4_Tuan_12.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_12.docx",
+            "sha": "c0e3ee81e33640c529cdf9eae4dec21158e2a0b3fd20595a61f0c033efbc5376",
+            "size": 686914
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "HDTN_4_Tuan_13.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_13.docx",
+            "sha": "6e60208ba4d7677904df943425efbf7b50cf394486552b94114c7c8f8b16db48",
+            "size": 790504
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "HDTN_4_Tuan_14.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_14.docx",
+            "sha": "144a56096adb63a199576e4a6baf1d5eb8b23e449701469b0f38b24bada83c16",
+            "size": 625280
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "HDTN_4_Tuan_15.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_15.docx",
+            "sha": "69444b0f58a68ab5f6f0f1b2e3dcc83ebe6d64e87ecda56bcf8ee06028953056",
+            "size": 33727
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "HDTN_4_Tuan_16.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_16.docx",
+            "sha": "12c56df2bf41f07784614f41d74e3f369995e974f615e9c687d7c6d155281a02",
+            "size": 33183
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "HDTN_4_Tuan_17.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_17.docx",
+            "sha": "a4fd44db5f573447b3d0757d7a2cc2fc79ea9dd09c60319043a3c97996647bd8",
+            "size": 32497
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "HDTN_4_Tuan_18.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_18.docx",
+            "sha": "500e662e8b41767ba76104e451102afb7a71d6f015ab44055593a4cec67cc9ee",
+            "size": 1563757
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "HDTN_4_Tuan_19.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_19.docx",
+            "sha": "92c12fa4a4ad668430fceb91d0913d53718ec0002d1450c359e54d5a72a7ccf0",
+            "size": 1307637
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "HDTN_4_Tuan_20.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_20.docx",
+            "sha": "1d5784db742f3d4e9f60ba55e4d05a09c9c3fd24e199fa19b69dfd62b040486b",
+            "size": 1418455
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "HDTN_4_Tuan_21.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_21.docx",
+            "sha": "0c909a7848c46d442c86f40b375e48614b414d109a7323f07cf7caddf181c8ed",
+            "size": 2274848
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "HDTN_4_Tuan_22.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_22.docx",
+            "sha": "b5d6c8ce68fb51bc1894e3b0f0c02cce3852044396445ae7a13c3e722e4be1a4",
+            "size": 3465680
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "HDTN_4_Tuan_23.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_23.docx",
+            "sha": "eb56fd02bb1409774542cf4f303ac93f8703c0a8974d4b0ec4bece68aa5f378f",
+            "size": 2944488
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "HDTN_4_Tuan_24.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_24.docx",
+            "sha": "3cf65c4b74d33519f94aa2dbb400ae5f5d9bb4470943130694d4c0d98a8e3a78",
+            "size": 4362552
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "HDTN_4_Tuan_25.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_25.docx",
+            "sha": "8fa893135e3751fe9ec21015fa664de72cca5ea75dff39b037006d3218260849",
+            "size": 3645607
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "HDTN_4_Tuan_26.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_26.docx",
+            "sha": "d49557a1dcb4a4e200e1d31fa12af89ec10b74ea104b0a8aad6a30174757b594",
+            "size": 1575675
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "HDTN_4_Tuan_27.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_27.docx",
+            "sha": "a0938aaa7c79ab95f606af03b52b104e4024d7134e1961bb0ba259e3e6eddb0d",
+            "size": 1662022
+          }
+        ],
+        "tuan_28": [
+          {
+            "name": "HDTN_4_Tuan_28.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_28.docx",
+            "sha": "fa36d4005c1d79e5c23a1791ad755fc0857bb01eb2174dca76302c0fed1b9dca",
+            "size": 1585956
+          }
+        ],
+        "tuan_29": [
+          {
+            "name": "HDTN_4_Tuan_29.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_29.docx",
+            "sha": "9f87010211cdbb5f22e019f613d9f598ba78463a17958910dbf571789c4e2b79",
+            "size": 1632939
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "HDTN_4_Tuan_30.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_30.docx",
+            "sha": "f43a7fc264ac778e6b2633ac7ca327e6a52633388e1789a197da0ff335a1d8d4",
+            "size": 1169105
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "HDTN_4_Tuan_31.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_31.docx",
+            "sha": "77c3cd8f12b929391109cea35604017790d83626887f00368e2e6101cf81fb8e",
+            "size": 1463909
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "HDTN_4_Tuan_32.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_32.docx",
+            "sha": "3c2af2e8a9344dd9abb46ce5d172fa4fb50af84a897f94bddec1f14b8addd316",
+            "size": 1708984
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "HDTN_4_Tuan_33.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_33.docx",
+            "sha": "b4a4a1bb08efd9b9cd30021782a4905fd05b10d376e92e2f75ed1a60b3c5f3bd",
+            "size": 1264294
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "HDTN_4_Tuan_34.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_34.docx",
+            "sha": "e3b742e5d970d0145bf517efef966f167c94daf14acd11c3b7943628f03ee9a9",
+            "size": 1426137
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "HDTN_4_Tuan_35.docx",
+            "path": "hdtn/khoi_4/HDTN_4_Tuan_35.docx",
+            "sha": "bef1bdea078ddcc43580920213e07dea54f603da9d727eb5ab5738377076eb30",
+            "size": 1821042
+          }
+        ]
+      }
+    },
+    "khoa_hoc": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_01.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_01.docx",
+            "sha": "f4da666971b05a8344f1dc81e7218bf2821f4d082bb81178111664406367b3c2",
+            "size": 794977
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_02.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_02.docx",
+            "sha": "b5262ebd2965316c40289cbd062c80c23335b2dd2630b81305ab4665feda79fa",
+            "size": 730227
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_03.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_03.docx",
+            "sha": "465a408b3b9cbe47076cf5581dc78eb00df153db511665712bd7073ee630e496",
+            "size": 613710
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_04.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_04.docx",
+            "sha": "0dd9391dd92824e5793690e77d58dfeba73239cccaec7ed5542e918d3522119c",
+            "size": 1716219
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_05.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_05.docx",
+            "sha": "597752bc330015d16ec530ae54696be463d51e4ca3e753009597cfcd720a45af",
+            "size": 1559949
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_06.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_06.docx",
+            "sha": "40a71a0fa94e0567163f1801a0af9227ade76cfe499e8486dd2662dad79c6dfa",
+            "size": 2141000
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_07.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_07.docx",
+            "sha": "3b74f91f0f905685fef7b51ff79667483f0829b6253636f7545917f5e24ed98c",
+            "size": 489242
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_08.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_08.docx",
+            "sha": "b90cff397c5d01058b3e3742ecc33003326c79e5c95141f7e30a8c62a5af65ca",
+            "size": 685918
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_09.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_09.docx",
+            "sha": "5f1eda16f85fabe16bae22f6e58d3ae95b41406a691ec45e393dbd71b6ded704",
+            "size": 526298
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_10.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_10.docx",
+            "sha": "804ceb2f9425037f556f45ffa7e779216ce7dfe7fbb41c191d30ede2072a15f5",
+            "size": 1472543
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_11.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_11.docx",
+            "sha": "c57960d64c05784c8693259cbc3a28ba5999f0be9f81dd02e7deb93a215641e2",
+            "size": 553007
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_12.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_12.docx",
+            "sha": "ca25b4aa052c923c0b47bab7ee4ce417d82e5c7f1ce80c5d05b6b1c57ea1a1bb",
+            "size": 460102
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_13.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_13.docx",
+            "sha": "0cd7b9eff6ff29aa83adaa5f272cb5021cab21acb38e15ca61421cc4fd53d91e",
+            "size": 1955116
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_14.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_14.docx",
+            "sha": "bc77373519973455e378a492c934fbdb10df65d98b52f5fc7919a001872f2ba2",
+            "size": 1100940
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_15.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_15.docx",
+            "sha": "66b285bcab519f9a5c492c9d0ae3c73fbd5511ed12b295602ad99bcb6c91011a",
+            "size": 663690
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_16.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_16.docx",
+            "sha": "da9b3c99016a5318e0275999d3c5aabf001878ad8f927ec0e831a697b062a544",
+            "size": 1677310
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_17.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_17.docx",
+            "sha": "811053432e04c590c7873d055eb24e97ef039fe9752c481199122ebf863dec15",
+            "size": 572590
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_18.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_18.docx",
+            "sha": "4c8652c3820cf6ce4b0da745458a923de3eefb1c5d9750a4fbb3355993fb6ece",
+            "size": 92432
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_19.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_19.docx",
+            "sha": "ec781b84d16c4840a2e0f0d3c8b929ed094e4182b0b51c8ba813fb38638806f9",
+            "size": 804302
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_20.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_20.docx",
+            "sha": "68d34bae5e7f32138d29613df834ac9e6b9fd91da1d2c3264c18637d7f69a8a3",
+            "size": 739788
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_21.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_21.docx",
+            "sha": "888f1ad144bcf884730087ae4c2c9a786ff8ca677cc655805bfee20341665b2c",
+            "size": 1153454
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_22.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_22.docx",
+            "sha": "7564b4f2ed6fcb5d5aee8b3d59c4863bf18a9190ffdae750824ee1b5bafa89e4",
+            "size": 889703
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_23.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_23.docx",
+            "sha": "5c11f9fb53fb1ac91b08bb1b749825edca10e22cadb922450fba382f33a6dd26",
+            "size": 1285204
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_24.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_24.docx",
+            "sha": "b782abd4e8edc7de52d55c70d5e785898a3745cd685dfe96cb38c331fe1ff1be",
+            "size": 652558
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_25.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_25.docx",
+            "sha": "8640efffb5713159d9207d16ec23962b36f4cf3b1fca8d9ce0e0a333c2dc6352",
+            "size": 656839
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_26.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_26.docx",
+            "sha": "d79795af8e1b050f3da00af956c9d16e0f9798a0ea9c874e77209d6e328d7931",
+            "size": 578498
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_27.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_27.docx",
+            "sha": "7808ff8e3ade08a4afbcd38b1009ea3a63ddc7d2499bd0b8d8cb795c97757282",
+            "size": 824457
+          }
+        ],
+        "tuan_28": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_28.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_28.docx",
+            "sha": "bb10f0a9912f574167a277e487d5b7cecdf131dd3f9ffb2f8a9c3f4d14cab556",
+            "size": 1008116
+          }
+        ],
+        "tuan_29": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_29.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_29.docx",
+            "sha": "5b696484492302558c13e97e5e5bd0b73184782acd10611388b52fba108296f8",
+            "size": 209013
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_30.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_30.docx",
+            "sha": "6094095643dd22df6673edf722c122870621903fd33665b75a2b855eeb04549e",
+            "size": 497637
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_31.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_31.docx",
+            "sha": "17ec7144e7e816075b71f462aaa1945486314114aa365c1b8a039b9bdb2894b5",
+            "size": 403029
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_32.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_32.docx",
+            "sha": "892c04ec6c9f17b9ff37bee07f312869a223d66f4308fb4cc08abdc2957b75b4",
+            "size": 472081
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_33.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_33.docx",
+            "sha": "84f691ab4a7a2328735726ebd8a97a7571db0669d3a45d6d2e8a02b8ced2c931",
+            "size": 264409
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_34.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_34.docx",
+            "sha": "95f42123d9359de40780a2b2ddf92f270dda5a38d997a2a2d8dd10e67a0dec37",
+            "size": 34592
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "Khoa_Hoc_4_Tuan_35.docx",
+            "path": "khoa_hoc/khoi_4/Khoa_Hoc_4_Tuan_35.docx",
+            "sha": "9d50038504986ee7ee9ad6e43fcb1578f86be532294524e18d8bb90cb2186c00",
+            "size": 34683
+          }
+        ]
+      }
+    },
+    "lich_su_dia_li": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "LSDL_4_Tuan_01.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_01.docx",
+            "sha": "5cff25554454e138495bb09175b43abadc1d277981f6fca320b1704ffc1527d3",
+            "size": 1271711
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "LSDL_4_Tuan_02.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_02.docx",
+            "sha": "1e134f8d734ffc52f567426a9657aabaf06d25c40c26c88339efa689000f42c7",
+            "size": 847306
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "LSDL_4_Tuan_03.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_03.docx",
+            "sha": "fc622ac7026b0bef59f4a4a97d42c7cc9c88786d4bdf611eb47df1449207259d",
+            "size": 396999
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "LSDL_4_Tuan_04.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_04.docx",
+            "sha": "4f3426ff12623a9b029307e5b9dcdc1775b92f2f4f1488dc071fee9166907f5a",
+            "size": 1479614
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "LSDL_4_Tuan_05.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_05.docx",
+            "sha": "1e536ed8d408491c686bdeb6a23b578578dccacc0b1216dead2fd85cbca81f2f",
+            "size": 806114
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "LSDL_4_Tuan_06.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_06.docx",
+            "sha": "388d5ba27aea7fb14870d5f13d391a08ed87cb79c6fb541e42d31f8ece81717b",
+            "size": 512657
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "LSDL_4_Tuan_07.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_07.docx",
+            "sha": "a0cd7ec3b133db17fd8ee059cb8c3c66cb7882b35dc412bf42cbcc3d54224b26",
+            "size": 938258
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "LSDL_4_Tuan_08.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_08.docx",
+            "sha": "890c3b75c99ab804135fb6608e27ee28d02569826aaa66df5d6b569638e39e9a",
+            "size": 967636
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "LSDL_4_Tuan_09.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_09.docx",
+            "sha": "2e5011086b739a3512cd1e02cc2e5da2f9af1dbdee908c005cc0e30a9c28fb22",
+            "size": 823403
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "LSDL_4_Tuan_10.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_10.docx",
+            "sha": "961e44d43a6313a1224e39860bd1c94bc2a444bc141b33c6d3263f2ce01e96c7",
+            "size": 1361577
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "LSDL_4_Tuan_11.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_11.docx",
+            "sha": "436d385579e715d4079238ab6bf8160b85ab83794ab588a3b3944e03dbf32920",
+            "size": 433310
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "LSDL_4_Tuan_12.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_12.docx",
+            "sha": "ddf809acdc62c518155c5b91b434149ede3b701aa7c292ffe8200977fb2cdf0b",
+            "size": 1200718
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "LSDL_4_Tuan_13.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_13.docx",
+            "sha": "997784f74354897c8f071456ee51c6348ab4c150e728afa54f02120c8046595a",
+            "size": 809207
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "LSDL_4_Tuan_14.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_14.docx",
+            "sha": "192185687d2515486d009f6f2e388768a27ad062756ff0ab96fc4e44db4070ea",
+            "size": 765051
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "LSDL_4_Tuan_15.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_15.docx",
+            "sha": "4db12d0a171e5d1b77ba7c7d4c29dc777ca8d2c5872a5e41f55f4e3835b8f779",
+            "size": 1615333
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "LSDL_4_Tuan_16.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_16.docx",
+            "sha": "3de7e7cf4f85e88369782f3e88054478a09ce70a14b38b462b0e1b15dc87d40b",
+            "size": 787794
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "LSDL_4_Tuan_17.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_17.docx",
+            "sha": "234f5d18dbd502d6a424fa7682da98ba2e1dcdce9f4547d6f79e1d3b14688423",
+            "size": 32202
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "LSDL_4_Tuan_18.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_18.docx",
+            "sha": "7a328bface7ef66e72ef72a6521518762fc2c861b69fc4cddf3a7b6590748cb7",
+            "size": 411969
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "LSDL_4_Tuan_19.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_19.docx",
+            "sha": "6b687f22bb0388224d19d36e15ecceec11f765f54b527fe70f358a8f2c6321ba",
+            "size": 2174916
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "LSDL_4_Tuan_20.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_20.docx",
+            "sha": "021e2b3be5c6bb4bb0a0620558d088409b094dab0f55a34050b51785b723138b",
+            "size": 254500
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "LSDL_4_Tuan_21.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_21.docx",
+            "sha": "ac708883996400d48246877a6e5096ce7e68add82b800e93e27e75c4d2368789",
+            "size": 1255572
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "LSDL_4_Tuan_22.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_22.docx",
+            "sha": "908747ac6ee8b9f959f84e07616e788356ecece80b17f7b1e1ed5e45aca884bd",
+            "size": 781081
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "LSDL_4_Tuan_23.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_23.docx",
+            "sha": "32a045322d3558b5a54e7e11306a8b548bc20e20e2df908480b9421d31b78375",
+            "size": 2514919
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "LSDL_4_Tuan_24.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_24.docx",
+            "sha": "51479feaa5481a34659161a638fc0616412d10179acc928d6821eb4cd1a55759",
+            "size": 1932848
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "LSDL_4_Tuan_25.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_25.docx",
+            "sha": "178417b11985e595cc143bbc1eade7b94076588120e206e0e68e6b1ad6f73462",
+            "size": 1968412
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "LSDL_4_Tuan_26.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_26.docx",
+            "sha": "64e1e4444593e2c1077884bb75ebc9cd90062b78a780b0453d3dda644d60f759",
+            "size": 1265893
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "LSDL_4_Tuan_27.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_27.docx",
+            "sha": "8317f4370f217980a9eddc2e3811f518853b76ae75aa0ed5ac986b0437583676",
+            "size": 508608
+          }
+        ],
+        "tuan_28": [
+          {
+            "name": "LSDL_4_Tuan_28.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_28.docx",
+            "sha": "6bc8daeda4b1d29c00f112191e9879206f95908e8ebd7da8a1992be4efe7151f",
+            "size": 378902
+          }
+        ],
+        "tuan_29": [
+          {
+            "name": "LSDL_4_Tuan_29.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_29.docx",
+            "sha": "b9502df1ddc21cef7f672aa3a2b60326fefdffd8873d73ff3f50df0dd941fcd3",
+            "size": 479826
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "LSDL_4_Tuan_30.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_30.docx",
+            "sha": "f952987bc7c6adf8207cd617e8ce56578b696dbd9e7c4148d6ef0e5b7dac805d",
+            "size": 576430
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "LSDL_4_Tuan_31.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_31.docx",
+            "sha": "db14bb9c8e63e1d1e1fa14ed7d780eb1ad49ccbcb0bd41b5ccd0a6066aeb57d6",
+            "size": 602650
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "LSDL_4_Tuan_32.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_32.docx",
+            "sha": "4a543e7574fdb6026f9ec0c661f517d4a0586df11a270d56861e8897185a3af0",
+            "size": 1314997
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "LSDL_4_Tuan_33.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_33.docx",
+            "sha": "e311dc5e2408986b0c747e5f3eb4429ad62b40bb963214b4be8ad6049d5fc9b2",
+            "size": 1075728
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "LSDL_4_Tuan_34.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_34.docx",
+            "sha": "fa116aed4cb69d991d5045a04cfa6d5cb7203543a76067c96e2d7c6ec3bfb227",
+            "size": 160230
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "LSDL_4_Tuan_35.docx",
+            "path": "lich_su_dia_li/khoi_4/LSDL_4_Tuan_35.docx",
+            "sha": "596c29a73b323eeb8418b3a86c5d0f488e45e04419ae73afc1a30ee398565170",
+            "size": 30466
+          }
+        ]
+      }
+    },
+    "mi_thuat": {
+      "khoi_4": {
+        "ca_nam": [
+          {
+            "name": "Mi_Thuat_4_ca_nam.doc",
+            "path": "mi_thuat/khoi_4/Mi_Thuat_4_ca_nam.doc",
+            "sha": "f230bf196b619784e64cb96b942c13d962c8b6d09ffbec6dfb4358ea77ae1f0e",
+            "size": 1264128
+          }
+        ]
+      }
+    },
+    "tieng_anh": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "Tieng_Anh_4_Tuan_01.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_01.doc",
+            "sha": "630d6c7e46692a7d1362977652ad46700abc4ffc3b1f315a31d26253650ab9fa",
+            "size": 2936832
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "Tieng_Anh_4_Tuan_02.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_02.doc",
+            "sha": "2906f82d30d045610363b6ddab033455efbe831d67fda11dfc2bb51160f56f4a",
+            "size": 4378624
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "Tieng_Anh_4_Tuan_03.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_03.doc",
+            "sha": "1dbb4477923de73525a0448aa6eccafd6c1fcef74c1ffb8ec900515eb653dbe1",
+            "size": 1493504
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "Tieng_Anh_4_Tuan_04.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_04.doc",
+            "sha": "ad1501028f596cafccbbbd23a1ba38336182d6573e0fba8872eda364efeb7936",
+            "size": 2981376
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "Tieng_Anh_4_Tuan_05.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_05.doc",
+            "sha": "dbbae97fd26e86335cdcac7e7c741265f5f6378a3a5f677f60f4739c19ea28f4",
+            "size": 3273728
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "Tieng_Anh_4_Tuan_06.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_06.doc",
+            "sha": "caf6f88c42e427d364673ab575e249ad0e83d072de706ce463f842a0a89c2bed",
+            "size": 1846784
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "Tieng_Anh_4_Tuan_07.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_07.doc",
+            "sha": "d91a1c3edbcacf2da0fcf8fcbccbc9b16104462cb8f85c80724d7aace514affc",
+            "size": 2803200
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "Tieng_Anh_4_Tuan_08.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_08.doc",
+            "sha": "e5b4a13a79b924c3493e7a0d37fbc8b9e8d335ab34e12070970fe73a66d5cfdf",
+            "size": 3669504
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "Tieng_Anh_4_Tuan_09.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_09.doc",
+            "sha": "cbc2c93b0e9318925e042e79ff511a4ad94afe96e629bf5dff9dbece48d59ae6",
+            "size": 1785856
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "Tieng_Anh_4_Tuan_10.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_10.doc",
+            "sha": "36d835f3699dd19be26144142f09df9d638f372b8e8a4e949acfd226304292c2",
+            "size": 3721728
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "Tieng_Anh_4_Tuan_11.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_11.doc",
+            "sha": "dc477748b0947b2bb8eba1a8d2db08687a1a61b5baed4ec2544afd7eff85cdfb",
+            "size": 2469376
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "Tieng_Anh_4_Tuan_12.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_12.doc",
+            "sha": "72d765f9f93a9989f5a7a2a8c72b637a946cb384fe5b1da550f8c3b391911122",
+            "size": 2464256
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "Tieng_Anh_4_Tuan_13.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_13.doc",
+            "sha": "67c089649dd6f1661f3c7d824f942c401a3619fb155a606ff5b69c95227c9034",
+            "size": 2926080
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "Tieng_Anh_4_Tuan_14.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_14.doc",
+            "sha": "5312565857caaa12d954e345625bee36ece3b248e555bcf7b11406c4f13bae30",
+            "size": 2614784
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "Tieng_Anh_4_Tuan_15.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_15.doc",
+            "sha": "e4d6a079a2c03df43355b64b7159c6a152b048e63c313b39bf099331b001bcb3",
+            "size": 2585600
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "Tieng_Anh_4_Tuan_16.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_16.doc",
+            "sha": "d0f7f8766615f9b0b62f304af2698fc944f2397c30a39fdebedf5b58c69aa936",
+            "size": 4296704
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "Tieng_Anh_4_Tuan_17.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_17.doc",
+            "sha": "f52afefc30c0134344e8fa85ddf452477d46a7a0ade4d1a82b69c871212d766f",
+            "size": 2995712
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "Tieng_Anh_4_Tuan_18.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_18.doc",
+            "sha": "397dcb9d7a84de6423c7604e182890f3cbe2ee31c7a44c30d23c90481173a27e",
+            "size": 95232
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "Tieng_Anh_4_Tuan_19.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_19.doc",
+            "sha": "6e91ce0932d76f222fdac02a0d0d7cd122801c8a933cf017a7e24ea543c0bde4",
+            "size": 2137088
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "Tieng_Anh_4_Tuan_20.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_20.doc",
+            "sha": "b8bc1a56ed7deab01feb1560af9a21fa9465cec1ce62ee008c061a14e6c9d595",
+            "size": 1662976
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "Tieng_Anh_4_Tuan_21.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_21.doc",
+            "sha": "ce6d249d3baff6703b970b74a25a4dd266e7d0f48139431b31d54b5072973054",
+            "size": 1271808
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "Tieng_Anh_4_Tuan_22.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_22.doc",
+            "sha": "96a68369fd17f49c1853d66f3124486be22a6ecf6f69fc7739a6d33ea99355e1",
+            "size": 2193920
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "Tieng_Anh_4_Tuan_23.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_23.doc",
+            "sha": "2b1d6d5cb5cec248f19d685e1ecedc8bdd36cc53fe51516d597d9e81b872082e",
+            "size": 1822720
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "Tieng_Anh_4_Tuan_24.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_24.doc",
+            "sha": "a9138567114778e7da25b521c2c6657839184d8a6d9f7604dda33394b1f262fa",
+            "size": 1620480
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "Tieng_Anh_4_Tuan_25.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_25.doc",
+            "sha": "ac63fd90269f37c74f8fdfcbca6d500d47f4752688a895cbc5be950b9280daaf",
+            "size": 2757120
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "Tieng_Anh_4_Tuan_26.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_26.doc",
+            "sha": "60cf7b1f2b753c2f0d45eba3d6b7ac9cdeb85b127246c66455f3bf09e6b07bfa",
+            "size": 1260032
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "Tieng_Anh_4_Tuan_27.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_27.doc",
+            "sha": "2de562af51cb0e3a31e2f302431dea0f4e497d45294cf09ccb6706d310ed58a7",
+            "size": 2576384
+          }
+        ],
+        "tuan_28": [
+          {
+            "name": "Tieng_Anh_4_Tuan_28.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_28.doc",
+            "sha": "0c5314a0c1c39feec58bce1da90e47f1a59b975732ae840646a42f2faf36cabb",
+            "size": 1656320
+          }
+        ],
+        "tuan_29": [
+          {
+            "name": "Tieng_Anh_4_Tuan_29.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_29.doc",
+            "sha": "acd0b399c2cd8fd507a68210c31bc31b2cac189f98bbca81cf5ff34d93993511",
+            "size": 1904640
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "Tieng_Anh_4_Tuan_30.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_30.doc",
+            "sha": "b62e8f58eb0c5ce2fde827b024b20548ee963924609e4883dc7560ea7041a567",
+            "size": 2132992
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "Tieng_Anh_4_Tuan_31.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_31.doc",
+            "sha": "c335ff70ca0ad3eb1ce1d682462348b918a78dcdf00cb8cccf4db8a84b5f341c",
+            "size": 1681408
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "Tieng_Anh_4_Tuan_32.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_32.doc",
+            "sha": "283f1eb22730a1a1c8056f631020695b8af91094bf09ff7127619e0cc3a58b37",
+            "size": 2414080
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "Tieng_Anh_4_Tuan_33.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_33.doc",
+            "sha": "6cb654bc4938086dfbf1809a53e14bfcb445b559d8cc79d2fc4b76c5fe179448",
+            "size": 2321920
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "Tieng_Anh_4_Tuan_34.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_34.doc",
+            "sha": "7243ec2588cc39066598fe834170e5bd38e5e3223199951382efebce9c891b3f",
+            "size": 1687552
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "Tieng_Anh_4_Tuan_35.doc",
+            "path": "tieng_anh/khoi_4/Tieng_Anh_4_Tuan_35.doc",
+            "sha": "7f5933088f4447ebec7804f5539f15c2a698c534243391558533feb7433ae7a6",
+            "size": 681984
+          }
+        ]
+      }
+    },
+    "tieng_viet": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "Tieng_Viet_4_Tuan_01.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_01.docx",
+            "sha": "1564d03c71432f70e4f9d6cc40ed593da6ce74477793dcf416472f9016462f18",
+            "size": 346806
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "Tieng_Viet_4_Tuan_02.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_02.docx",
+            "sha": "2d03330cb6fd1a535f62be475ea4489a158547df27a0ee62587f4a8d4ad4577d",
+            "size": 51649
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "Tieng_Viet_4_Tuan_03.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_03.docx",
+            "sha": "bbe3414aff18bbbd5a628a8508daea4066d6570367aaefd9d41b220d95e10782",
+            "size": 1823654
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "Tieng_Viet_4_Tuan_04.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_04.docx",
+            "sha": "bebcdd8bc17f6221fdfb028692860346aab7cbc533c1ac302efc0cac76ec4170",
+            "size": 1900820
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "Tieng_Viet_4_Tuan_05.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_05.docx",
+            "sha": "0cd147f77d94c92e96a3f159eb7d25c756a560163a752de056cc2c64ea351baa",
+            "size": 2885709
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "Tieng_Viet_4_Tuan_06.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_06.docx",
+            "sha": "d9c043c6184666d2bf1fb3fb326c4e5c83a040ec762c3cbbd3df42e30238068e",
+            "size": 1519718
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "Tieng_Viet_4_Tuan_07.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_07.docx",
+            "sha": "698b204733afe5ec841d1b598d6b1759f3772adb8e21a4afc66baea78aac5d6c",
+            "size": 1739076
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "Tieng_Viet_4_Tuan_08.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_08.docx",
+            "sha": "52f31bfcbc50412e92a2cf9f9cad20decb504f684966366fdd11e5d50d3283db",
+            "size": 713583
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "Tieng_Viet_4_Tuan_09.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_09.docx",
+            "sha": "84493a1a0fb32df14921b5e0ee8c2d20d5d5fd3243f4c6664327c5bd4db9d349",
+            "size": 5794322
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "Tieng_Viet_4_Tuan_10.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_10.docx",
+            "sha": "f4be874651e5e1b934a05491b3165047bae30de2e2a7e880b3370bec7e090450",
+            "size": 3101914
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "Tieng_Viet_4_Tuan_11.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_11.docx",
+            "sha": "800ff25b26ed9486f09b7fa05110158390b6ec1facdee9d55c6fb3eca5255e1b",
+            "size": 1660244
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "Tieng_Viet_4_Tuan_12.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_12.docx",
+            "sha": "8afff47e445baf0701cc9044406e56d30e55f7d83931e05bc5283c624955f55f",
+            "size": 660081
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "Tieng_Viet_4_Tuan_13.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_13.docx",
+            "sha": "f15ba526e9a9df5cda52b57862f2c23d12bbd257f9ad30da79d85203716b9744",
+            "size": 1537044
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "Tieng_Viet_4_Tuan_14.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_14.docx",
+            "sha": "1b410c75ffe722197dcb5432508b9342115c7fafd3d0f718bfc3d3f800a14a7a",
+            "size": 2895622
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "Tieng_Viet_4_Tuan_15.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_15.docx",
+            "sha": "8919490718948c6770233aea396046b95eaac2ab356047a86317f530e3438510",
+            "size": 2010710
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "Tieng_Viet_4_Tuan_16.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_16.docx",
+            "sha": "d00b50ab16e48bdec2e53649dcab2f26a67b78bf55183b62dce6d479aa253f68",
+            "size": 1989101
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "Tieng_Viet_4_Tuan_17.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_17.docx",
+            "sha": "742bcf98548fdb6a0d4e91c7bb356b43161dcfe0b477a195f2c649ddccdc342e",
+            "size": 1871091
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "Tieng_Viet_4_Tuan_18.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_18.docx",
+            "sha": "63f606d25417423ee8c063533f6486ddf5c29e8ab6b2989edadf81b68a1ad7e8",
+            "size": 2125720
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "Tieng_Viet_4_Tuan_19.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_19.docx",
+            "sha": "5fb5135230f6265431b060ab2a9266afea7731af108080d4015333d4ab66d3c5",
+            "size": 2552136
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "Tieng_Viet_4_Tuan_20.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_20.docx",
+            "sha": "46b92cdd62c4da6a95c0568e1852e7376549f62575a091f87b2bbd372d1cb659",
+            "size": 46719
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "Tieng_Viet_4_Tuan_21.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_21.docx",
+            "sha": "85ec893b39fb432b028b1c7095a18d495750c379649b68545900e3d36bf38b17",
+            "size": 1042810
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "Tieng_Viet_4_Tuan_22.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_22.docx",
+            "sha": "6a8bb141efccd5eca7bc3f021276c2a42fcced2ed6922adaebf0e6a61197ae3a",
+            "size": 2904870
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "Tieng_Viet_4_Tuan_23.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_23.docx",
+            "sha": "fb1e75e49d426d3b570aed5ad3d2a01ef52a75ebfb2b2f2aca65f2831bae0124",
+            "size": 2023038
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "Tieng_Viet_4_Tuan_24.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_24.docx",
+            "sha": "2bb7be840443b49a34a3595db1cd93bb91920c740382293babb56f1a922b0ea5",
+            "size": 1442977
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "Tieng_Viet_4_Tuan_25.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_25.docx",
+            "sha": "eb82caf52de64c55a94dea3902c809a2d3c9a3d12e221ee817ea74586878131e",
+            "size": 4355431
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "Tieng_Viet_4_Tuan_26.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_26.docx",
+            "sha": "a41dc286d72b6f0bfbbae04b0cc852b751efb03e9b3435a51328712b6849f84d",
+            "size": 405665
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "Tieng_Viet_4_Tuan_27.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_27.docx",
+            "sha": "571bd359e27d5e312343e1e9564313a0b2e3eebec80a004c80467e2c9785ce0c",
+            "size": 1615160
+          }
+        ],
+        "tuan_28": [
+          {
+            "name": "Tieng_Viet_4_Tuan_28.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_28.docx",
+            "sha": "3700d54a6588302aedd5edb05f0b11455bea1e6f3e68a0341e7b96d03c9d7415",
+            "size": 5518257
+          }
+        ],
+        "tuan_29": [
+          {
+            "name": "Tieng_Viet_4_Tuan_29.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_29.docx",
+            "sha": "e4c74291f78446d8e33a71a220b2c9b4136714bd91d0ed214b81614978a9ada8",
+            "size": 4140551
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "Tieng_Viet_4_Tuan_30.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_30.docx",
+            "sha": "8a067ebbfa524bc0e7440f0c4f2c1968d3bc77c5821311237840a12f7ea4d255",
+            "size": 3590074
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "Tieng_Viet_4_Tuan_31.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_31.docx",
+            "sha": "ffd5778516401262c1da06d952580c5cf2c182da8260c9a992edbe857fdc60bb",
+            "size": 2561548
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "Tieng_Viet_4_Tuan_32.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_32.docx",
+            "sha": "2d0e253c660daee22d1a306a379b9a623141a93eecdb87ebe08e6b81809e0679",
+            "size": 4767726
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "Tieng_Viet_4_Tuan_33.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_33.docx",
+            "sha": "462679f745ee93c6005535918adcfc70f30a80668e9a5e4e0da7f30b6dc0e324",
+            "size": 2706374
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "Tieng_Viet_4_Tuan_34.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_34.docx",
+            "sha": "94bff8008309b99e85c38cedab560529825029fdb8756208d05d4e7a6e82d7e7",
+            "size": 3451823
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "Tieng_Viet_4_Tuan_35.docx",
+            "path": "tieng_viet/khoi_4/Tieng_Viet_4_Tuan_35.docx",
+            "sha": "397385afa4d652b49a6ffad3953defcddf9c3d7846dd1ad3d0708f6dd8cda9fa",
+            "size": 1232411
+          }
+        ]
+      }
+    },
+    "toan": {
+      "khoi_4": {
+        "tuan_1": [
+          {
+            "name": "Toan_4_Tuan_01.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_01.docx",
+            "sha": "405fa3167b6c42fbb42022ff76655d127dea470ba32c88b122e0813d0052ad7d",
+            "size": 2156251
+          }
+        ],
+        "tuan_2": [
+          {
+            "name": "Toan_4_Tuan_02.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_02.docx",
+            "sha": "874efe05b284402f3d7280c36c26d9b2b33263081a9d15879703d209efdc494d",
+            "size": 1734802
+          }
+        ],
+        "tuan_3": [
+          {
+            "name": "Toan_4_Tuan_03.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_03.docx",
+            "sha": "6fd2fa4c3d04dd8b36b5bea6caada791207c4abe067b746fe1c9e485671b25b8",
+            "size": 1867066
+          }
+        ],
+        "tuan_4": [
+          {
+            "name": "Toan_4_Tuan_04.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_04.docx",
+            "sha": "047b83032952b0bbfacbcd546aff7a6e94eac5231d28e99870fbf36e3c3a2c78",
+            "size": 2234872
+          }
+        ],
+        "tuan_5": [
+          {
+            "name": "Toan_4_Tuan_05.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_05.docx",
+            "sha": "60c083f4584a9649acb5ce6f9fd1e64d507d0fe0ab1b9b6f421e84073b1eb60f",
+            "size": 2431622
+          }
+        ],
+        "tuan_6": [
+          {
+            "name": "Toan_4_Tuan_06.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_06.docx",
+            "sha": "7ff6438ad44605319b5adceebaae3936cd7e5fe5ad3d3a4c20d9134542f34824",
+            "size": 6127841
+          }
+        ],
+        "tuan_7": [
+          {
+            "name": "Toan_4_Tuan_07.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_07.docx",
+            "sha": "4e2936c709089de095c9b02ab3628dde9f0bc86454b0bf69bff629d936b50bc8",
+            "size": 1910579
+          }
+        ],
+        "tuan_8": [
+          {
+            "name": "Toan_4_Tuan_08.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_08.docx",
+            "sha": "07236d9497513219c9c1b7464d355b5ae29efdcc8d5e3bfc8c7c535641f38730",
+            "size": 3382880
+          }
+        ],
+        "tuan_9": [
+          {
+            "name": "Toan_4_Tuan_09.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_09.docx",
+            "sha": "6df5937bab275d1d909d81fdf51c640d75ffe82d95ee5685948c66b9b2b0cf72",
+            "size": 3120119
+          }
+        ],
+        "tuan_10": [
+          {
+            "name": "Toan_4_Tuan_10.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_10.docx",
+            "sha": "156041be70689a89c025334bbf2a6a0c03967ce977547e28510b8cdccebb5e9b",
+            "size": 4442868
+          }
+        ],
+        "tuan_11": [
+          {
+            "name": "Toan_4_Tuan_11.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_11.docx",
+            "sha": "42bd8945d6578e5ccad7d8dcff532692b4846e04dd045e561c3e7d964ed9edfa",
+            "size": 3246739
+          }
+        ],
+        "tuan_12": [
+          {
+            "name": "Toan_4_Tuan_12.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_12.docx",
+            "sha": "e80382240906753780510ed410c19c2bb9050b6470fc05bb233d55173362c68e",
+            "size": 2482773
+          }
+        ],
+        "tuan_13": [
+          {
+            "name": "Toan_4_Tuan_13.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_13.docx",
+            "sha": "7f756eccc506018665475ab855abf1d20aed7c605e43340ef5b40a8b3e37f944",
+            "size": 1384763
+          }
+        ],
+        "tuan_14": [
+          {
+            "name": "Toan_4_Tuan_14.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_14.docx",
+            "sha": "25fbb919b455bd7e3e389b2fed0bfb510ed4994722559e2293c9a763b6e9d274",
+            "size": 4893729
+          }
+        ],
+        "tuan_15": [
+          {
+            "name": "Toan_4_Tuan_15.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_15.docx",
+            "sha": "ca54e8924edab860438271504b4fd8353272967bf7790013b08eec5308a27804",
+            "size": 990180
+          }
+        ],
+        "tuan_16": [
+          {
+            "name": "Toan_4_Tuan_16.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_16.docx",
+            "sha": "020723831935e9313248850f8553fbfc3b30f34de63eec9a6a0d262dd901a3bc",
+            "size": 1556263
+          }
+        ],
+        "tuan_17": [
+          {
+            "name": "Toan_4_Tuan_17.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_17.docx",
+            "sha": "1daab9b9df1a9405d05bb7efc95aee02b8ae386c1809894d574e43f1ba09359d",
+            "size": 1377487
+          }
+        ],
+        "tuan_18": [
+          {
+            "name": "Toan_4_Tuan_18.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_18.docx",
+            "sha": "7bb04498085b0f42eba96603e6a974848d13946969a0452dece3935e76c8443f",
+            "size": 1218455
+          }
+        ],
+        "tuan_19": [
+          {
+            "name": "Toan_4_Tuan_19.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_19.docx",
+            "sha": "a117f26569d25605eb7e4e940c9500c552b6022f4755713ba283c7d5e4b63716",
+            "size": 4295477
+          }
+        ],
+        "tuan_20": [
+          {
+            "name": "Toan_4_Tuan_20.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_20.docx",
+            "sha": "74aa631b29e6a14397d86a5c2c2c1ccf3324dc786cfecddfb2cc87d545674931",
+            "size": 1194170
+          }
+        ],
+        "tuan_21": [
+          {
+            "name": "Toan_4_Tuan_21.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_21.docx",
+            "sha": "05629f30603f9adf7f43432e04c6a765b7b660031fe3d32ba4667a5f76e1cea1",
+            "size": 1190390
+          }
+        ],
+        "tuan_22": [
+          {
+            "name": "Toan_4_Tuan_22.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_22.docx",
+            "sha": "8efe18ae72fe0b4ec39f73cc9f90d1012e8b4c5dde5bbf45ddc2c64cbde5b6bd",
+            "size": 3723008
+          }
+        ],
+        "tuan_23": [
+          {
+            "name": "Toan_4_Tuan_23.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_23.docx",
+            "sha": "c32ebcf67efe10b04ef876ee9f57146c3a9623d5c9c045457a8375993fa2df39",
+            "size": 3030596
+          }
+        ],
+        "tuan_24": [
+          {
+            "name": "Toan_4_Tuan_24.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_24.docx",
+            "sha": "c83ed398b1eb7f61ecb36c49e5e6347aae4e7273e9b2b91a42d496fa025ff23e",
+            "size": 2194686
+          }
+        ],
+        "tuan_25": [
+          {
+            "name": "Toan_4_Tuan_25.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_25.docx",
+            "sha": "664d0a76bb954d1698e5af5164626abfb4d666bae9c199c781d86dc596265d53",
+            "size": 2676309
+          }
+        ],
+        "tuan_26": [
+          {
+            "name": "Toan_4_Tuan_26.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_26.docx",
+            "sha": "280061e65d23b62ad7be5b7520dd497bb8371ea7d347d3deb740728e97ab2c07",
+            "size": 2905451
+          }
+        ],
+        "tuan_27": [
+          {
+            "name": "Toan_4_Tuan_27.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_27.docx",
+            "sha": "41fdffa9d35361795c4d2e862fc97c42ce3e200e37e2f72d10f87582a58c535d",
+            "size": 2846939
+          }
+        ],
+        "tuan_28": [
+          {
+            "name": "Toan_4_Tuan_28.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_28.docx",
+            "sha": "707ecc66f86bd4e8802534b4c3e96d482b5ca3117095c2c12ad9af2334a62e58",
+            "size": 1583991
+          }
+        ],
+        "tuan_29": [
+          {
+            "name": "Toan_4_Tuan_29.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_29.docx",
+            "sha": "d4acb925637d6b49f3c43319499bf72df36764e348a7ce917412c582b2a06921",
+            "size": 1014023
+          }
+        ],
+        "tuan_30": [
+          {
+            "name": "Toan_4_Tuan_30.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_30.docx",
+            "sha": "25a40e14c3fa0daeb1849539b9efdaeeae61c9d4fe5e108e1a84366cd3b12332",
+            "size": 1445290
+          }
+        ],
+        "tuan_31": [
+          {
+            "name": "Toan_4_Tuan_31.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_31.docx",
+            "sha": "af3c9c388758e24bcc6f9823f664e7f296169a9f5878cfe338b278527763db2d",
+            "size": 1386377
+          }
+        ],
+        "tuan_32": [
+          {
+            "name": "Toan_4_Tuan_32.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_32.docx",
+            "sha": "93ae086bb7cfffcde2adf3cb951991150de21dac0cb85b15fb10a77bf787012c",
+            "size": 1188479
+          }
+        ],
+        "tuan_33": [
+          {
+            "name": "Toan_4_Tuan_33.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_33.docx",
+            "sha": "4d5614116e3660502506ef1dc1745627bac14611263f8453c391c60a9befaa27",
+            "size": 1329466
+          }
+        ],
+        "tuan_34": [
+          {
+            "name": "Toan_4_Tuan_34.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_34.docx",
+            "sha": "c5728c4a154eb634236bd1f5fdcc316b86d8776e3bfc459956bb3bc876bf14f5",
+            "size": 879080
+          }
+        ],
+        "tuan_35": [
+          {
+            "name": "Toan_4_Tuan_35.docx",
+            "path": "toan/khoi_4/Toan_4_Tuan_35.docx",
+            "sha": "44910381a386c4b6fe50593cb16e02f490c58f597c415a5e1e30c78e69cb5673",
+            "size": 1325198
+          }
+        ]
+      }
+    }
+  }
 }
