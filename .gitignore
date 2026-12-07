@@ -1,0 +1,16 @@
+# Tệp tạm của Microsoft Word (tránh đẩy nhầm lên kho)
+~$*.docx
+~$*.doc
+~WRL*.tmp
+*.tmp
+*.bak
+
+# Tệp hệ thống Windows / macOS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Python cache (nếu chạy thử build_manifest.py trên máy)
+__pycache__/
+*.pyc

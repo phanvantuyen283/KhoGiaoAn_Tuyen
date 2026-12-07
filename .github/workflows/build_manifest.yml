@@ -1,0 +1,42 @@
+name: Cap nhat Manifest Kho Giao An
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'manifest.json'
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tai ma nguon kho luu tru
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Thiet lap Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Quet thu muc 12 mon va tao manifest.json
+        run: python scripts/build_manifest.py
+
+      - name: Commit va day manifest.json neu co thay doi
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet manifest.json; then
+            echo "Khong co thay doi nao trong manifest.json."
+          else
+            git add manifest.json
+            git commit -m "chore: tu dong cap nhat manifest.json"
+            git push
+          fi
